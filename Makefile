@@ -126,7 +126,7 @@ VULNCHECK_IGNORE ?=
 .PHONY: vulncheck
 vulncheck:
 	@PKGS="$(shell go list -mod=mod ./... | grep -v /vendor/)"; \
-	IGNORE_JSON= $$(printf '%s\n' $(VULNCHECK_IGNORE) | jq -R . | jq -s .); \
+	IGNORE_JSON=$$(printf '%s\n' $(VULNCHECK_IGNORE) | jq -R . | jq -s .); \
 	ERR=$$(mktemp); \
 	trap 'rm -f "$$ERR"' EXIT INT TERM; \
 	OUT=$$(go run golang.org/x/vuln/cmd/govulncheck@$(GOVULNCHECK_VERSION) -format json $$PKGS 2>$$ERR); \
