@@ -13,6 +13,7 @@ coverage.out
 # OS
 .DS_Store
 /.dark-factory.lock
+/.dark-factory.log
 /prompts/log
 /specs/log
 /.update-logs/
