@@ -1,7 +1,10 @@
 ---
-status: approved
+status: prompted
 approved: "2026-12-24T12:50:12Z"
+generating: "2026-12-24T13:01:29Z"
+prompted: "2026-12-24T13:06:40Z"
 branch: dark-factory/return-only-valid-client-ip
+task: 07cfb41e-144b-5ee6-bf42-64aed5abb8ea
 ---
 
 ## Summary
