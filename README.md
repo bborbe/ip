@@ -7,7 +7,7 @@ Simple HTTP service that returns the client's IP address.
 
 ## Features
 
-- Returns client IP from `X-Forwarded-For`, `X-Real-IP`, or `RemoteAddr`
+- Returns client IP from `X-Forwarded-For`, `X-Real-IP`, `X-Remote-Addr`, or `RemoteAddr`
 - Prometheus metrics at `/metrics`
 - Health check at `/healthz`
 - Readiness check at `/readiness`
@@ -49,6 +49,8 @@ Returns the client's IP address as plain text.
 2. `X-Real-IP`
 3. `X-Remote-Addr`
 4. `RemoteAddr`
+
+Header values that are not valid IP addresses are skipped and the next source is checked.
 
 **Example:**
 ```bash
